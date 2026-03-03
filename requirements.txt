@@ -1,0 +1,9 @@
+yt-dlp>=2024.1.0
+typer>=0.9.0
+rich>=13.7.0
+colorama>=0.4.6
+PyQt6>=6.4.0
+PyQt6-sip>=13.4.0
+PyQt6-WebEngine>=6.4.0
+qdarkstyle>=3.0.0
+pillow>=10.0.0
